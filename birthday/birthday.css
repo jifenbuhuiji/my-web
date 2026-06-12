@@ -3,7 +3,7 @@ body {
     font-weight: 400;
     font-style: normal;
     text-align: center;
-    background: #a2d2ff;
+    background: linear-gradient(#a2d2ff, #EFB0C9 );
     color: #ffffff;
 
     text-shadow: 0px 0px 3px black;
@@ -39,8 +39,48 @@ body {
     margin-top: 50px;
 }
 
-#img-gift {
-    height: 400px;
+.img-gift {
+    height: 600px;
+    width: 400px;
     border: #ffffff 4px solid;
     border-radius: 5px;
+    background-image: url("/images/gift.webp");
+    background-size: cover;
+    margin: 10px auto;
+}
+
+#img-gift-five {
+    height: 200px;
+}
+
+#img-gift-one:hover {
+    background-image: url("/images/gift2.png");
+    background-size: cover;
+}
+
+#img-gift-two:hover {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSySBLPt1I10GhY_ww_KDG_h1ylB5jgofQPEg&s");
+}
+
+#img-gift-three:hover {
+    background-image: url("https://5b0988e595225.cdn.sohucs.com/q_70,c_zoom,w_640/images/20190214/961a2da316c542dba612b5643f556b52.jpeg");
+}
+
+#img-gift-four:hover {
+    background-image: url("https://haowallpaper.com/link//common/file/previewFileImg/18540189466742144");
+}
+
+#img-gift-five:hover{
+    background-image: url("https://images.steamusercontent.com/ugc/789759067880112884/77FCA25315FBA363ECC128E4E810A53DDC41A278/?imw=512&imh=487&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true");
+}
+
+.anchor {
+    margin: 20px auto 100px auto;
+    width: 400px;
+    font-style: italic;
+}
+
+a {
+    text-decoration: none;   /* 去掉下划线 */
+    color: red;          /* 继承父元素的文字颜色 */
 }
