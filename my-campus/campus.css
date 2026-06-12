@@ -1,0 +1,103 @@
+body {
+    text-align: center;
+    background:linear-gradient( #7fc7f3, white) ;
+}
+
+#title {
+    background: url(/images/校徽+校名-蓝色.png);
+    background-size: contain;
+    background-position: start;
+    background-repeat: no-repeat;
+    height: 100px;
+}
+
+#hero {
+    margin-top: 10px;
+    background-image: url(/images/风景照1.jpg);
+    height: 600px;
+    background-size: cover;
+    /* background-repeat: no-repeat;  */
+    background-position: center;
+
+    border: 4px white solid;
+    border-radius: 8px;
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero:hover {
+    background-image: url(/images/主楼广场.jpg);
+}
+
+#Wel {
+    background-color: #457B9D;
+    margin-top: 220px;
+    border: 0px white solid;
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+
+#Int {
+    background-color: #1D3557;
+    border: 0px white solid;
+    border-radius: 8px;
+    padding: 5px 10px;
+    width: 450px;
+}
+
+#picture {
+    margin: 20px auto 50px auto;
+    background-color: #F1FAEE;
+    border: white 10px solid;
+    border-radius: 5px;
+    color: #1D3557;
+}
+
+/* #picture:hover {
+    background: url("/images/学校名.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+} */
+
+#main-floor {
+    display: flex;
+    justify-content: space-around;
+}
+
+.pitc {
+    height: 300px;
+    border: 3px #1D3557 solid;
+    border-radius: 50%;
+}
+
+.block-one {
+    width: 400px;
+}
+
+#card {
+    background: #A8DADC;
+    border-radius: 5px;
+    border-bottom: 6px #1D3557 solid;
+    height: 350px;
+    width: 650px;
+    margin: 20px auto 20px auto;
+    display: flex;
+}
+
+#img-tutor {
+    margin: 20px ;
+    border-radius: 10px;
+}
+
+#infer {
+    margin: 20px 40px;
+}
+
+#part-2:hover {
+    background-image: url("/images/主楼.jpg");
+}
