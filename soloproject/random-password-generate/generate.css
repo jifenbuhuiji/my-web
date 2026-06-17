@@ -1,0 +1,69 @@
+body {
+    background: #1F2937;
+    color: white;
+    font-family: "Karla", sans-serif;
+}
+
+#title {
+    /* height: 80px; */
+    width: 354px;
+    margin: 115px 144px 0px 52px;
+    font-size: 20px;
+    font-weight: 800;
+    /* overflow: hidden; */
+}
+
+#content {
+    color: #4ADF86;
+}
+
+#sologan {
+    font-weight: 200;
+    color: rgb(252, 243, 243);
+}
+
+#btn-el {
+    background: #10B981;
+    color: white;
+    height: 42px;
+    width: 191px;
+    font-size: medium;
+    font-weight: 500;
+
+    margin-top: 60px;
+    border: 2px solid #10B981;
+    border-radius: 5px;
+
+    padding: 9px 15px 9px 17px;
+}
+
+#btn-el:active {
+    transform: scale(0.97);
+    filter: brightness(0.8);
+}
+
+#line {
+    margin-top: 35px;
+    background-color: #1F2937; /* Fill */
+    border: 1px solid #2F3E53; /*Stroke，假设 Weight（粗细）为 2px*/
+}
+
+.password {
+    background: #273549;
+    width: 211px;
+    height: 39px;
+
+    margin-top: 35px;
+    border: 0px solid #273549;
+    border-radius: 2px;
+
+    color: #55F991;
+    outline: none;
+
+    vertical-align: top; /* 或者 middle，只要是 top/middle 就不会基线对齐 */
+}
+
+#password-el1 {
+    margin-left: 52px;
+    margin-right: 24px;
+}
