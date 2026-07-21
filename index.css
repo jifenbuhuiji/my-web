@@ -1,18 +1,16 @@
 body {
-    padding: 40px;
-    background: whitesmoke;
     text-align: center;
 }
 
-#apple-shelf {
-    background: lightcoral;
-    border-radius: 10px;
-    height: 30px;
-    margin: 10px 0;
+#container {
+    margin-top: 30px;
 }
 
-#orange-shelf {
-    background: lightsalmon;
-    border-radius: 10px;
-    height: 30px;
+#container button {
+    background: lightcoral;
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
 }
