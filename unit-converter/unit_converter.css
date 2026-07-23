@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    /* background-color: #6943FF; */
+}
+
+#head {
+    background-color: #6943FF;
+    width: 550px;
+    height: 285px;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+#title {
+    color: white;
+    width: 448.4px;
+    height: 38px;
+    font-weight: bolder;
+    font-size: 26px;
+
+    margin: 33px auto auto;
+    text-align: center;
+    line-height: 38px;
+}
+
+#num {
+    display: block;
+    background-color: #6943FF;
+    color: white;
+
+    margin: 30px auto;
+
+    width: 117px;
+    height: 83px;
+
+    border: #B295FF 2px solid;
+    border-radius: 5px;
+
+    text-align: center;
+    font-weight: bolder;
+    font-size: 60px;
+    /* letter-spacing: 3px; */
+    outline: none;
+}
+
+#con-btn {
+    display: block;
+
+    width: 117px;
+    height: 42px;
+
+    border: white 1px solid;
+    border-radius: 4px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    color: #3D3D3D;
+    font-size: 18px;
+}
+
+#mybody {
+    background-color: #F4F4F4;
+    height: 507px;
+    width: 550px;
+
+    margin: 0 auto;
+    overflow: auto;
+}
+
+.block {
+    width: 500px;
+    height: 108.57px;
+
+    background-color: white;
+
+    margin: 36px auto;
+    overflow: auto;
+}
+
+.graph {
+    width: 346px;
+    height: 25px;
+
+    margin: 16px auto;
+    text-align: center;
+
+    color: #5A537B;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.content {
+    width: 346px;
+    height: 25px;
+
+    margin: 0px auto 0px;
+    text-align: center;
+    font-size: 14px;
+    color: #353535;
+}
