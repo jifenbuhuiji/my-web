@@ -1,33 +1,9 @@
-// // Use .innerHTML to render a Buy! button inside the div container
+// Challenge:
+// Round the price in the button down to two decimal places.
+// Don't know which method to use? Google it!
 
-// const div = document.getElementById("container")
-
-// div.innerHTML = "<button onclick='buy()'>Buy?</button>"
-
-// function buy() {
-//     div.innerHTML += "<p>Thank you for buying</p>"
-// }
-
-// const recipient = "James"
-// const sender = "Cheers Per"
-
-// const email = `Hey ${recipient} ! 
-// How is it going? ${sender}`
-
-// console.log(email)
-
-// const welcomeEl = document.getElementById("welcome-el")
-
-// function greetUser(welcome, name, emoji) {
-//     welcomeEl.textContent = `${welcome}, ${name}, this is a very nice day${emoji}`
-// }
-
-// greetUser("Hello", "Jams", "🎉")
-
-function getFirst(arr) {
-    return arr[0]
-}
-
-let arr = [0, 1, 1]
-
-console.log(getFirst(arr))
+let totalPrice = "420.69235632455"
+let num = Number(totalPrice)
+num = num.toFixed(2)
+const btn = document.getElementById("purchase-btn")
+btn.textContent = `Buy €${ num }`
